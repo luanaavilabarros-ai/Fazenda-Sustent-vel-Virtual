@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3fff3;
+  color: #1f3d1f;
+}
+
+header {
+  background: #1d6b3a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 2.4rem;
+}
+
+nav {
+  background: #14532d;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 75vh;
+  background: linear-gradient(rgba(0, 70, 20, 0.65), rgba(0, 70, 20, 0.65)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background: #ffd447;
+  color: #14532d;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.farm-map {
+  position: relative;
+  max-width: 900px;
+  height: 500px;
+  margin: 30px auto;
+  border-radius: 25px;
+  background:
+    linear-gradient(135deg, #7ac74f 25%, #4f9d3a 25%, #4f9d3a 50%, #8fd694 50%, #8fd694 75%, #60a561 75%);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+.farm-map::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 500px;
+  background: #5aa9e6;
+  left: 55%;
+  top: 0;
+  transform: rotate(20deg);
+  opacity: 0.7;
+}
+
+.point {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.point:hover {
+  transform: scale(1.15);
+}
+
+.lavoura {
+  top: 70px;
+  left: 90px;
+}
+
+.pecuaria {
+  bottom: 80px;
+  left: 140px;
+}
+
+.nascente {
+  top: 90px;
+  right: 160px;
+}
+
+.reserva {
+  bottom: 80px;
+  right: 110px;
+}
+
+.compostagem {
+  top: 210px;
+  left: 390px;
+}
+
+.energia {
+  top: 60px;
+  left: 430px;
+}
+
+.info-box {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.info-box h3 {
+  color: #1d6b3a;
+  margin-bottom: 10px;
+}
+
+.impact {
+  background: #e8f8e8;
+}
+
+.score-box {
+  background: white;
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.actions button,
+.quiz button {
+  background: #218c4f;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.actions button:hover,
+.quiz button:hover {
+  background: #14532d;
+}
+
+#impactMessage,
+#quizResult {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+footer {
+  background: #14532d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .farm-map {
+    height: 420px;
+  }
+
+  .point {
+    width: 55px;
+    height: 55px;
+    font-size: 1.5rem;
+  }
+
+  .lavoura {
+    top: 50px;
+    left: 35px;
+  }
+
+  .pecuaria {
+    bottom: 70px;
+    left: 50px;
+  }
+
+  .nascente {
+    top: 80px;
+    right: 50px;
+  }
+
+  .reserva {
+    bottom: 60px;
+    right: 40px;
+  }
+
+  .compostagem {
+    top: 190px;
+    left: 45%;
+  }
+
+  .energia {
+    top: 40px;
+    left: 45%;
+  }
+}
