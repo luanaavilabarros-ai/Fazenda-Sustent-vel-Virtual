@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazenda Sustentável Virtual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Fazenda Sustentável Virtual</h1>
+  <p>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+</header>
+
+<nav>
+  <a href="#fazenda">Fazenda</a>
+  <a href="#impacto">Impacto</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<section class="hero">
+  <h2>Explore uma fazenda que produz e preserva</h2>
+  <p>Clique nos espaços da fazenda para aprender como cada área contribui para a sustentabilidade.</p>
+  <a href="#fazenda" class="btn">Entrar na fazenda</a>
+</section>
+
+<section id="fazenda" class="section">
+  <h2>Mapa Interativo da Fazenda</h2>
+
+  <div class="farm-map">
+    <button class="point lavoura" data-title="Lavoura Sustentável" data-text="A lavoura sustentável utiliza rotação de culturas, plantio direto e manejo correto do solo para produzir alimentos sem degradar o ambiente.">🌾</button>
+
+    <button class="point pecuaria" data-title="Pecuária Responsável" data-text="A pecuária responsável cuida do bem-estar animal, usa pastagens bem manejadas e evita a degradação do solo.">🐄</button>
+
+    <button class="point nascente" data-title="Proteção das Nascentes" data-text="As nascentes devem ser protegidas com vegetação nativa, evitando contaminação e garantindo água para a produção e para a vida.">💧</button>
+
+    <button class="point reserva" data-title="Reserva Legal" data-text="A reserva legal conserva a biodiversidade, protege animais silvestres e mantém o equilíbrio ecológico da propriedade rural.">🌳</button>
+
+    <button class="point compostagem" data-title="Compostagem" data-text="A compostagem transforma restos orgânicos em adubo natural, reduzindo resíduos e melhorando a fertilidade do solo.">♻️</button>
+
+    <button class="point energia" data-title="Energia Solar" data-text="A energia solar reduz custos, diminui a emissão de poluentes e torna a fazenda mais eficiente e sustentável.">☀️</button>
+  </div>
+
+  <div class="info-box">
+    <h3 id="infoTitle">Clique em um ponto da fazenda</h3>
+    <p id="infoText">Ao explorar o mapa, você descobrirá práticas sustentáveis usadas no campo.</p>
+  </div>
+</section>
+
+<section id="impacto" class="section impact">
+  <h2>Painel de Impacto Sustentável</h2>
+  <p>Clique nas ações abaixo e veja sua fazenda evoluir.</p>
+
+  <div class="score-box">
+    <p>Produção sustentável: <span id="production">0</span>%</p>
+    <p>Preservação ambiental: <span id="environment">0</span>%</p>
+  </div>
+
+  <div class="actions">
+    <button data-prod="20" data-env="15">Usar plantio direto</button>
+    <button data-prod="15" data-env="25">Proteger mata ciliar</button>
+    <button data-prod="10" data-env="20">Fazer compostagem</button>
+    <button data-prod="20" data-env="20">Usar energia renovável</button>
+  </div>
+
+  <p id="impactMessage">Comece escolhendo uma ação sustentável.</p>
+</section>
+
+<section id="quiz" class="section quiz">
+  <h2>Quiz da Fazenda Sustentável</h2>
+  <p>Qual prática ajuda a preservar o solo?</p>
+
+  <button class="quiz-btn" data-correct="false">Queimar a vegetação</button>
+  <button class="quiz-btn" data-correct="true">Fazer rotação de culturas</button>
+  <button class="quiz-btn" data-correct="false">Desmatar áreas de nascente</button>
+
+  <p id="quizResult"></p>
+</section>
+
+<footer>
+  <p>Produzir com responsabilidade é cuidar do futuro.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
